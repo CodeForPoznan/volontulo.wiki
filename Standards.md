@@ -1,0 +1,1 @@
+Code standads, that we try to obey.
