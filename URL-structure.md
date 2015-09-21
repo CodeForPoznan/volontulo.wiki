@@ -10,6 +10,8 @@
 /contact - contact form to site owner/admin
 /login - redirect to /users/login
 /logout - redirect to /users/logout
+/register - redirect to /users/register
+/password-reset - redirect to /users/password-reset
 ```
 
 ## Users
@@ -20,7 +22,7 @@
 /users/login - user login form
 /users/logout - url for proper logout
 /users/password-reset - form for resetting password
-/users/password-reset/<hash> <- wtf?
+/users/password-reset/<hash> - <hash> is identifier automatically constructed for a link for recovering password sent on specified e-mail
 /users/<slug>-<ID> - user view page
 /users/<slug>-<ID>/contact - contact form to user
 ```
