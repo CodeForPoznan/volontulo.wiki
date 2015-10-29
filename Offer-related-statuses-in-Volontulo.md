@@ -38,7 +38,7 @@ An Offer can be:
 * published:
  * after positive moderation by Administrator,
 * rejected:
- * after positive moderation by Administrator.
+ * after negative moderation by Administrator.
 
 # Recruitment statuses 
 Within an Offer, Recruitment at a specific moment can be:
